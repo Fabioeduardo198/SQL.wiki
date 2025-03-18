@@ -1,0 +1,5 @@
+Select j.name
+from msdb.dbo.sysjobsteps s`
+inner join msdb.dbo.sysjobs j
+on j.job_id = s.job_id
+where s.command like '%NOME_DA_PROCEDURE%'
